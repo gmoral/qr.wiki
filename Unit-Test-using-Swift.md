@@ -12,3 +12,41 @@
 
 **A safety-net**
 * Unit Testing is mandatory when working with CI/CD. Without such a mechanism like automated testing as a safety-net, who can guarantee we won't deploy a defective service?
+
+**Documentation**
+* This is considered better than internal documentation.
+
+**Efficiency**
+* We can save a lot of time because the coder only needs to focus on a single unit without worrying it will break another part of the project
+
+**Code Quality**
+* The existence of Unit Testing is a sign that it's a good project
+
+# How does it work?
+
+* Add the test dependency
+
+* Create a test file
+
+* Create a class to test
+
+* Write a test for our class
+
+* Combine multiple tests in a group
+
+* Run the tests and give feedback
+
+**Given-When-Then, Template**
+
+* The given part describes the state of the world before you begin the behavior, you're specifying in this scenario. You can think of it as the pre-conditions to the test
+
+* The when section is that behavior that you're specifying
+
+* Finally the then section describes the changes you expect due to the specified behavior
+
+# References
+
+https://martinfowler.com/bliki/GivenWhenThen.html
+
+https://flutter.dev/docs/cookbook/testing/unit/introduction
+
