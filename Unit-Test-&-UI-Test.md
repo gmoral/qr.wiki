@@ -61,4 +61,5 @@ https://github.com/seanhenry/SwiftMockGeneratorForXcode
 
 # References
 https://martinfowler.com/bliki/GivenWhenThen.html
+
 https://medium.com/mobil-dev/quick-and-nimble-5c90aa6b3d48
