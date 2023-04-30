@@ -1,5 +1,7 @@
 [The Clean Code Blog (by Robert C. Martin (Uncle Bob))](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
 
+[Clean Architecture and MVVM on iOS](https://tech.olx.com/clean-architecture-and-mvvm-on-ios-c9d167d9f5b3)
+
 [Clean Architecture: A Craftsman's Guide to Software Structure and Design (by Robert C. Martin (Uncle Bob))](https://github.com/gmoral/Books/blob/master/Clean%20Architecture%20A%20Craftsman's%20Guide%20to%20-%20Robert%20C.%20Martin.epub)
 
 [Clean Craftsmanship: Disciplines, Standards, and Ethics (by Robert C. Martin (Uncle Bob))](https://www.amazon.com/Clean-Craftsmanship-Disciplines-Standards-Ethics-ebook/dp/B095C16LSW/ref=sr_1_1?crid=1314BVPD20OSV&keywords=clean+craftsmanship&qid=1682872168&sprefix=clean+craf%2Caps%2C296&sr=8-1)
