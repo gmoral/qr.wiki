@@ -4,7 +4,7 @@
 
 * Its goal is to verify the correctness of a unit of logic under a variety of conditions
 
-* External dependencies of the unit under test are generally mocked out using swift mock generator
+* External dependencies of the unit under test are generally mocked out (using swift mock generator)
 
 * They generally don’t read from or write to disk, render to screen, or receive user actions from outside the process running the test
 
