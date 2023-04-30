@@ -27,6 +27,7 @@ _Write no more production code that will resolve the currently failing test. Onc
 _First make it work. then make it right._
 _The law of refactoring.First you write a small amount of failing test code. Then you write a small amount of passing production code. Then you clean up the mess you just made._
 
+![RED_GREEN_REFACTOR](https://user-images.githubusercontent.com/805764/235366832-3369ca6d-ea2e-4976-8c4c-7a2c8419682d.svg)
 
 
 
