@@ -25,6 +25,7 @@ _Write no more production code that will resolve the currently failing test. Onc
 # The Fourth Law
 
 _First make it work. then make it right._
+_The law of refactoring.First you write a small amount of failing test code. Then you write a small amount of passing production code. Then you clean up the mess you just made._
 
 
 
