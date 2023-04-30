@@ -65,3 +65,5 @@ https://martinfowler.com/bliki/GivenWhenThen.html
 https://medium.com/mobil-dev/quick-and-nimble-5c90aa6b3d48
 
 https://medium.com/assertqualityassurance/earlgrey2-setting-up-white-box-testing-capability-e90af19a3fee
+
+https://medium.com/@ar.sarris/swift-dependency-interaction-testing-ec10a75d52c
