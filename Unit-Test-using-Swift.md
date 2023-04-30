@@ -45,8 +45,8 @@
 * Finally the then section describes the changes you expect due to the specified behavior
 
 # Demonstrations
-_We are working on that..._
 
+![XcodeMockGenerator](https://user-images.githubusercontent.com/805764/235367451-b1880dfe-8e3d-467f-b681-ca84af0285c8.gif)
 
 # References
 https://github.com/seanhenry/SwiftMockGeneratorForXcode
