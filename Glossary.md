@@ -1,1 +1,5 @@
-TDD = Test Driven Development
+TDD or Test Driven Development
+
+GWT or Given When Then
+
+CI/CD or Continuous Integration/Continuous Deployment pipeline
