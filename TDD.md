@@ -22,5 +22,10 @@ _Write no more of a test that is sufficient to fail or fail to compile. Resolve 
 
 _Write no more production code that will resolve the currently failing test. Once the test passes, write more test code._
 
+# The Fourth Law
+
+_First make it work. then make it right._
+
+
 
 
