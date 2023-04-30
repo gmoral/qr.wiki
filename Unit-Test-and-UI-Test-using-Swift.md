@@ -53,7 +53,7 @@
 https://github.com/google/EarlGrey/tree/earlgrey2
 
 # Plugin
-An Xcode extension (plugin) and command line tool to generate [spy](https://github.com/seanhenry/SwiftMockGeneratorForXcode#what-is-a-spy), [stub](https://github.com/seanhenry/SwiftMockGeneratorForXcode#what-is-a-stub), [dummy](https://github.com/seanhenry/SwiftMockGeneratorForXcode#what-is-a-dummy), and [partial spy](https://github.com/seanhenry/SwiftMockGeneratorForXcode#what-is-a-partial-spy) classes automatically.
+* An Xcode extension (plugin) and command line tool to generate [spy](https://github.com/seanhenry/SwiftMockGeneratorForXcode#what-is-a-spy), [stub](https://github.com/seanhenry/SwiftMockGeneratorForXcode#what-is-a-stub), [dummy](https://github.com/seanhenry/SwiftMockGeneratorForXcode#what-is-a-dummy), and [partial spy](https://github.com/seanhenry/SwiftMockGeneratorForXcode#what-is-a-partial-spy) classes automatically.
 https://github.com/seanhenry/SwiftMockGeneratorForXcode
 
 # References
