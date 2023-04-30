@@ -1,1 +1,2 @@
-![Class](https://github.com/gmoral/qr/tree/master/README_files/app_screen_flow.svg?raw=true "App Screen Flow")
+![app_screen_flow](https://user-images.githubusercontent.com/805764/235360576-98c15b45-5a00-4786-81af-9cfe478564d4.svg)
+
