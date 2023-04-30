@@ -48,7 +48,7 @@
 
 ![XcodeMockGenerator](https://user-images.githubusercontent.com/805764/235367451-b1880dfe-8e3d-467f-b681-ca84af0285c8.gif)
 
-# Framework
+# Frameworks
 * Quick and Nimble are frameworks that are used in Unit tests in iOS. [Quick](https://github.com/Quick/Quick) is a testing framework and [Nimble](https://github.com/Quick/Nimble) is a matching framework. They help us to write tests more easily and readably in addition to verifying how your programs behave. According to its documentation
 https://github.com/Quick/Nimble
 
