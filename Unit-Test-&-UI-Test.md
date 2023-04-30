@@ -52,9 +52,13 @@
 * EarlGrey 2.0 is a native iOS UI automation test framework that combines [EarlGrey](https://github.com/google/EarlGrey) with [XCUITest](https://developer.apple.com/library/archive/documentation/DeveloperTools/Conceptual/testing_with_xcode/chapters/09-ui_testing.html), Apple's official UI Testing Framework.
 https://github.com/google/EarlGrey/tree/earlgrey2
 
+* Quick and Nimble are frameworks that are used in Unit tests in iOS. [Quick](https://github.com/Quick/Quick) is a testing framework and [Nimble](https://github.com/Quick/Nimble) is a matching framework. They help us to write tests more easily and readably in addition to verifying how your programs behave. According to its documentation
+https://github.com/Quick/Nimble
+
 # Plugin
 * An Xcode extension (plugin) and command line tool to generate [spy](https://github.com/seanhenry/SwiftMockGeneratorForXcode#what-is-a-spy), [stub](https://github.com/seanhenry/SwiftMockGeneratorForXcode#what-is-a-stub), [dummy](https://github.com/seanhenry/SwiftMockGeneratorForXcode#what-is-a-dummy), and [partial spy](https://github.com/seanhenry/SwiftMockGeneratorForXcode#what-is-a-partial-spy) classes automatically.
 https://github.com/seanhenry/SwiftMockGeneratorForXcode
 
 # References
 https://martinfowler.com/bliki/GivenWhenThen.html
+https://medium.com/mobil-dev/quick-and-nimble-5c90aa6b3d48
