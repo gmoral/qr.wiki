@@ -55,6 +55,9 @@ https://github.com/Quick/Nimble
 * EarlGrey 2.0 is a native iOS UI automation test framework that combines [EarlGrey](https://github.com/google/EarlGrey) with [XCUITest](https://developer.apple.com/library/archive/documentation/DeveloperTools/Conceptual/testing_with_xcode/chapters/09-ui_testing.html), Apple's official UI Testing Framework.
 https://github.com/google/EarlGrey/tree/earlgrey2
 
+*Appium designed to facilitate UI automation of many app platforms, including mobile (iOS, Android, Tizen), browser (Chrome, Firefox, Safari), desktop (macOS, Windows), TV (Roku, tvOS, Android TV, Samsung), and more.
+(http://appium.io/docs/en/2.0/)
+
 # Plugin
 * An Xcode extension (plugin) and command line tool to generate [spy](https://github.com/seanhenry/SwiftMockGeneratorForXcode#what-is-a-spy), [stub](https://github.com/seanhenry/SwiftMockGeneratorForXcode#what-is-a-stub), [dummy](https://github.com/seanhenry/SwiftMockGeneratorForXcode#what-is-a-dummy), and [partial spy](https://github.com/seanhenry/SwiftMockGeneratorForXcode#what-is-a-partial-spy) classes automatically.
 https://github.com/seanhenry/SwiftMockGeneratorForXcode
