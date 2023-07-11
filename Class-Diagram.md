@@ -1,3 +1,2 @@
-![ScannQR-Class Diagram Clean A drawio (1)](https://github.com/gmoral/qr/assets/805764/18abf7ee-f6ab-4d71-827f-90966eab3075)
 
-
+![ScannQR-Class Diagram Clean A drawio (2)](https://github.com/gmoral/qr/assets/805764/9eb44095-01a3-4a7c-ae63-e74ae5e0b947)
